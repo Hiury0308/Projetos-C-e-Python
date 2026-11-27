@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+int main()
+{
+    //Declaração das variaveis
+    int numero1, numero2, resto;
+
+    printf("Digite o primeiro numero: ");
+    if(scanf("%d", &numero1) != 1)
+    {
+        printf("Entrada invalida.\n");
+        return 1;
+    }
+
+    printf("Digite o segundo numero: ");
+    if(scanf("%d", &numero2) != 1)
+    {
+        printf("Entrada invalida.\n");
+        return 1;
+    }
+
+    //operação de proteção para garantir que o primeiro número seja maior que o segundo
+    if(numero1 <= numero2 || numero2 <= 0)
+    {
+        printf("To com preguiça de explicar o pq que da erro aqui silva.\n");
+        return 1;
+    }
+
+    //processamento
+    for(resto = numero1; resto >= numero2; resto -= numero2)
+    {
+    }
+
+    //saída para o usuário
+    printf("O resto da divisao entre %d e %d eh %d.\n", numero1, numero2, resto);
+
+    return 0;
+}
